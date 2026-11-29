@@ -17,3 +17,7 @@ npm install
 npm start          # or: npm run dev
 npm run sync       # re-pull data
 ```
+
+## Secrets and environment
+
+`pull-from-supabase.js` now reads `SUPABASE_SERVICE_ROLE_KEY` from the environment and stops if it is missing. Google API keys embedded in photo URLs inside the `data/` export were redacted (Nov 17). Removing a value from the latest commit does not remove it from git history, so any key that was committed earlier should be treated as exposed until it is rotated.
